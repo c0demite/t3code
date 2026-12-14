@@ -24,9 +24,9 @@ _Avoid_: Approval (upstream's per-command permission prompt)
 The view that shows the main agent, the crew, and what each of them is doing right now.
 _Avoid_: Lot map, dashboard
 
-**Goal**:
+**Mission**:
 What the user asks the main agent to achieve. It owns the tasks, the usage limit and the outcome report.
-_Avoid_: Project (upstream's workspace record), epic, mission
+_Avoid_: Goal (upstream's per-thread `/goal` command), project (upstream's workspace record), epic
 
 **Council**:
 Several models answering the same question independently, returned as one recommendation and the points they disagree on.

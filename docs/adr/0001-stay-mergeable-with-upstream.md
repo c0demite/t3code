@@ -5,3 +5,5 @@ We keep pulling changes from `pingdotgg/t3code` instead of cutting the fork loos
 ## Consequences
 
 The visual redesign has to touch upstream UI files, so it will be the main source of merge conflicts. Prefer changing shared UI primitives over individual screens.
+
+Upstream numbers database migrations in one sequence and refuses to start on a history it does not recognise. Fork tables must never join that sequence; they need storage with its own migration history.
